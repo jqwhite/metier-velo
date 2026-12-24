@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found — Métier Vélo</title>
+<style>
+body{margin:0;background:#e9e6de;color:#333835;font:1.2rem/1.65 system-ui}
+main{max-width:35rem;margin:16vh auto;padding:0 8vw}
+h1{font:400 clamp(2.8rem,9vw,5rem)/1.08 Georgia,serif;letter-spacing:-.055em;margin:.25em 0}
+a{color:#78512d;text-underline-offset:.2em}nav{display:flex;gap:1.4rem;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<main>
+<h1>Métier <em>Vélo</em></h1>
+<p>This page is no longer here. Explore Jamie White’s bicycles, the workshop, and the parts he designed.</p>
+<nav><a href="/#gallery">Bicycles</a> <a href="/#workshop">In the workshop</a> <a href="/#components">Components</a></nav>
+</main>
+<script>
+const base = location.hostname === 'jqwhite.github.io' ? '/metier-velo/' : '/';
+const path = location.pathname.slice(base.length);
+for (const a of document.links) a.href = base + a.hash;
+const store = path.match(/^store\/(p\d+|c\d+)(?:\/|$)/);
+const post = path.match(/^(?:1|5)\/post\/\d{4}\/\d{2}\/([a-z0-9-]+)\.html$/);
+if (store) {
+  const views = {p8:'components',p12:'components',p31:'components',p32:'components',p10:'x12',p11:'x12',p27:'dropouts',p28:'dropouts',p18:'materials',p21:'materials',p34:'team-lugs',p38:'team-lugs',p37:'super622',p41:'super622',p42:'super622',c4:'components'};
+  location.replace(base + '#' + (views[store[1]] || 'gallery'));
+} else if (post) {
+  location.replace(base + 'blog/' + post[1] + '/');
+} else if (/^blog\/(?:category|archives|previous)\//.test(path)) {
+  location.replace(base + '#gallery');
+}
+</script>
+</body></html>

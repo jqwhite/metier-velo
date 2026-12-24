@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#34393a">
+  <title>Métier Vélo — Custom bicycles by Jamie White</title>
+  <meta name="description" content="A photographic archive of Jamie White’s handbuilt bicycles, with carbon fiber tubes and custom 3D-printed titanium lugs. Métier Vélo, Las Cruces, New Mexico.">
+  <meta property="og:title" content="Métier Vélo">
+  <meta property="og:description" content="Custom bicycles in carbon fiber and titanium, designed and built by Jamie White.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/lettering-small.jpg">
+  <link rel="icon" type="image/png" href="img/icon.png">
+  <link rel="preload" as="font" href="fonts/newsreader-normal400.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/newsreader-italic400.woff2" type="font/woff2" crossorigin>
+  <script>
+    // Apply the saved background before the page paints, including on direct photo links.
+    try {
+      if (localStorage.getItem('metier-velo-theme') === 'light') document.documentElement.dataset.theme = 'light';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <main class="cover">
+    <picture class="backdrop">
+      <source media="(max-width: 620px) and (max-resolution: 1.5dppx)" srcset="img/lettering-small.jpg">
+      <img src="img/lettering.jpg" width="2000" height="1334" fetchpriority="high" alt="Raised Métier lettering along the carbon down tube of the Winter Training Bike.">
+    </picture>
+    <header class="masthead">
+      <img class="fleur" src="img/fleur.png" width="399" height="454" alt="">
+      <nav aria-label="Main">
+        <a class="text-link" href="#about" id="about-link" aria-haspopup="dialog">About</a>
+        <a class="text-link" href="#previews" id="gallery-link" aria-haspopup="dialog">
+          <svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <rect x="1.25" y="1.25" width="5.9" height="5.9" rx=".6"/><rect x="10.85" y="1.25" width="5.9" height="5.9" rx=".6"/>
+            <rect x="1.25" y="10.85" width="5.9" height="5.9" rx=".6"/><rect x="10.85" y="10.85" width="5.9" height="5.9" rx=".6"/>
+          </svg>
+          Gallery
+        </a>
+        <button class="appearance" type="button" hidden></button>
+      </nav>
+    </header>
+
+    <div class="intro">
+      <p class="kicker">Custom bicycles</p>
+      <h1 lang="fr">Métier <em>Vélo</em></h1>
+      <p class="description">Carbon fiber and 3D-printed titanium.<br>Handbuilt by Jamie White.</p>
+    </div>
+
+    <footer class="foot">
+      <p class="location">
+        <svg aria-hidden="true" width="57" height="24" viewBox="0 0 66 26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m1 22 7-3 4-4 3 1 5-7 2 4 3-2 2 3 4-7 2 2 3-6 3 8 2-3 3 6 2-2 4 5 3-3 5 5 7 3"/>
+          <path d="m14 21 8-8m5 8 6-12m3-6-1 11-3 6m11-1-4-8m8 6 4 4"/>
+        </svg>
+        Las Cruces, New Mexico
+      </p>
+      <nav class="filmstrip" id="previews" aria-label="Bicycle photographs">
+        <a href="img/winter.jpg" aria-label="Winter Training Bike" aria-haspopup="dialog"><img src="img/winter-thumb.jpg" alt="" width="244" height="163"></a>
+        <a href="img/classic-stays.jpg" aria-label="Classic Race" aria-haspopup="dialog"><img src="img/classic-stays-thumb.jpg" alt="" width="244" height="163"></a>
+        <a href="img/emma.jpg" aria-label="Emma’s Do-It-All Road Bike" aria-haspopup="dialog"><img src="img/emma-thumb.jpg" alt="" width="244" height="129"></a>
+        <a href="img/super622-front.jpg" aria-label="Super622" aria-haspopup="dialog"><img src="img/super622-front-thumb.jpg" alt="" width="244" height="163"></a>
+        <a href="img/mtb-dropouts.jpg" aria-label="Métier Vélo Mountain Bike" aria-haspopup="dialog"><img src="img/mtb-dropouts-thumb.jpg" alt="" width="244" height="163"></a>
+      </nav>
+    </footer>
+  </main>
+
+  <dialog id="about" aria-label="About Métier Vélo">
+    <div class="about-inner">
+      <div class="viewer-tools">
+        <button class="appearance" type="button" hidden></button>
+        <button type="button" class="close" aria-label="Close about" autofocus>
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m5 5 14 14M19 5 5 19"/></svg>
+        </button>
+      </div>
+      <div class="about-image">
+        <img src="img/workshop.jpg" width="1066" height="800" alt="The newly finished Winter Training Bike outside the glass doors of the Métier Vélo workshop, with snow on the ground." loading="lazy">
+      </div>
+      <article class="story">
+        <p class="kicker">The framebuilder</p>
+        <h2>Jamie White</h2>
+        <p>Jamie had been racing bicycles since 1982. His search for a custom framebuilder ended when he decided to become one. He founded Métier Vélo in 2013.</p>
+        <p>Each frame began with the rider’s measurements. Jamie designed the titanium lugs to set the angles where the carbon tubes met. If a tube broke, he could unbond the joint and replace just that tube.</p>
+        <blockquote>“It is immensely satisfying to finish an object of beauty and strength that lets you go fast.”</blockquote>
+        <p class="attribution">Jamie White, <cite>Why Framebuilding?</cite> (2015)</p>
+        <a class="detail-link" href="#press" id="press-link">Press &amp; interviews</a>
+      </article>
+      <article class="press" id="press-panel" hidden>
+        <a href="#about" class="back-link" id="back-to-about">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m8 3-6 6 6 6M2 9h15"/></svg>
+          About
+        </a>
+        <h2 tabindex="-1">Press &amp; interviews</h2>
+        <ol>
+          <li>
+            <a href="https://www.slugmag.com/community/action-sports/bike-bmx/metier-velo/" target="_blank" rel="noopener noreferrer">
+              <time datetime="2017-05-04">4 May 2017</time>
+              <span><strong>SLUG Magazine</strong>Building Momentum — Q&amp;A with Jamie White</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.pinkbike.com/news/bespoked-bicycle-show-2017-randoms.html" target="_blank" rel="noopener noreferrer">
+              <time datetime="2017-04-13">13 Apr 2017</time>
+              <span><strong>Pinkbike</strong>The Super622 at Bespoked</span>
+            </a>
+          </li>
+          <li>
+            <a id="press-gcn" href="https://www.youtube.com/watch?v=60BcSOeKIY0&amp;t=116s" target="_blank" rel="noopener noreferrer">
+              <time datetime="2017-04-07">7 Apr 2017</time>
+              <span><strong>Global Cycling Network</strong>Simon Richardson on the Super622 <span class="timecode">1:56–3:17</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://road.cc/content/tech-news/220281-16-stunning-handbuilt-bicycles-see-bespoked-show-weekend" target="_blank" rel="noopener noreferrer">
+              <time datetime="2017-04-03">3 Apr 2017</time>
+              <span><strong>road.cc</strong>16 handbuilt bicycles to see at Bespoked</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://bikerumor.com/nahbs-2016-metier-velo-carrer-biwakoguma-journey-and-patrick-in-new-builder-round-up/" target="_blank" rel="noopener noreferrer">
+              <time datetime="2016-04-05">5 Apr 2016</time>
+              <span><strong>BikeRumor</strong>Anna Schwinn talks with Jamie at NAHBS</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://velo.outsideonline.com/road/road-gear/nahbs-2016-3d-printing-hits-its-stride/?scope=anon" target="_blank" rel="noopener noreferrer">
+              <time datetime="2016-03-17">17 Mar 2016</time>
+              <span><strong>CyclingTips <span class="now">now at Velo</span></strong>3D printing hits its stride at NAHBS</span>
+            </a>
+          </li>
+        </ol>
+      </article>
+    </div>
+  </dialog>
+
+  <dialog id="gallery" aria-label="Métier Vélo gallery">
+    <div class="gallery-inner">
+      <header class="gallery-head">
+        <span class="wordmark" lang="fr">Métier <em>Vélo</em></span>
+        <div class="collections" role="group" aria-label="Gallery collection">
+          <button type="button" class="text-link" id="show-bicycles" aria-pressed="true">Bicycles</button>
+          <button type="button" class="text-link" id="show-materials" aria-pressed="false">Materials</button>
+          <button type="button" class="text-link" id="show-components" aria-pressed="false">Components</button>
+        </div>
+        <div class="viewer-tools">
+          <button class="appearance" type="button" hidden></button>
+          <button class="close" type="button" aria-label="Close gallery" autofocus>
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m5 5 14 14M19 5 5 19"/></svg>
+          </button>
+        </div>
+      </header>
+      <div class="exhibit">
+        <button class="picture" type="button" aria-label="Enlarge photograph">
+          <span class="photographs"><img id="photo" alt="" fetchpriority="high"></span>
+          <span class="zoom-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6 10h8m-4-4v8"/>
+            </svg>
+          </span>
+        </button>
+        <div class="notes">
+          <div aria-live="polite" aria-atomic="true">
+            <p class="kicker" id="category"></p>
+            <h2 id="model"></h2>
+            <p id="caption"></p>
+            <blockquote id="quotation" hidden></blockquote>
+            <a class="detail-link" id="related" hidden></a>
+          </div>
+          <div id="angles" role="group" aria-label="Photographic views"></div>
+        </div>
+      </div>
+      <footer class="foot gallery-foot">
+        <div class="paging">
+          <button type="button" class="text-link" id="previous" aria-label="Previous bicycle">Previous</button>
+          <span aria-hidden="true"></span>
+          <button type="button" class="text-link" id="next" aria-label="Next bicycle">Next</button>
+        </div>
+        <nav class="filmstrip" id="thumbnails" aria-label="Select a bicycle"></nav>
+      </footer>
+    </div>
+  </dialog>
+
+  <dialog id="enlarged" aria-label="Enlarged photograph">
+    <button type="button" class="close" aria-label="Close enlarged photograph" autofocus>
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m5 5 14 14M19 5 5 19"/></svg>
+    </button>
+    <div class="photographs"><img id="large-photo" alt=""></div>
+  </dialog>
+
+  <noscript>
+    <style>
+      #about { display:block; position:relative; inset:auto; margin:2rem auto }
+      #about .close {display:none}
+    </style>
+
+  </noscript>
+</body>
+</html>

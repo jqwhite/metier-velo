@@ -9,3 +9,4 @@ The gallery includes Tim Crossman’s filament-wound tubes, the Micro-Adjusting 
 GitHub Pages serves the static files in this repository. Open `index.html` to view the site locally. Arrow keys or swipes move through the photographs. Each view has its own link. The reading background is saved in the visitor’s browser.
 
 The site uses Newsreader and DM Sans. Their licenses are included in the fonts directory.
+
